@@ -1,6 +1,6 @@
 __________________________________Command Lines:__________________________________
 
---help
+--help \n
 Returns all the possible commands with parameters and format (kind of like this!)
 
 --create [eventName, date, startTime, duration, location]
