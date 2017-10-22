@@ -1,1 +1,1 @@
-Welcome to the discordbot wiki!
+Welcome to the EventBot wiki!
